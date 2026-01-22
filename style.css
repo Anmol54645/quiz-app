@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app {
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+select, button {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+}
+
+select {
+  background: rgba(255,255,255,0.2);
+  color: white;
+  outline: none;
+}
+
+select option {
+  color: black;
+}
+
+/* ✅ Buttons Styling */
+button {
+  background: #00c6ff;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.02);
+  background: #00ff99;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* ✅ Option styling */
+.option {
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+.option.selected {
+  background: #00ff99;
+  color: black;
+  font-weight: bold;
+}
+
+/* ✅ NEW: Next + Submit in one row */
+.btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn-group button {
+  width: 100%;
+}
+
+/* ✅ Utility */
+.hidden {
+  display: none;
+}
